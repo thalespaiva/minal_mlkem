@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/bin/bash
 
 # Copyright 2025 LG Electronics, Inc. All Rights Reserved.
 # SPDX-License-Identifier: Apache-2.0
